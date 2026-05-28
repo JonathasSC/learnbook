@@ -1,0 +1,47 @@
+{% load i18n %}
+
+<footer class="w-full mt-12 border-t border-zinc-200 bg-white">
+    <div class="w-full max-w-[1440px] mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-8 text-sm text-zinc-600">
+        <div class="flex flex-col gap-3">
+            <a href="/" class="flex items-center gap-2">
+                <span class="text-xl font-extrabold text-blue-600">Sh0rtly<span class="text-zinc-800">.com</span></span>
+            </a>
+            <p class="text-zinc-500 leading-relaxed">
+                {% trans "Simplify your links with style. Track clicks, performance, and reach with Sh0rtly." %}
+            </p>
+        </div>
+
+        <div>
+            <h3 class="text-zinc-800 font-semibold mb-3">{% trans "Navigation" %}</h3>
+            <ul class="space-y-2">
+                <li><a href="{% url 'converter:home' %}" class="hover:text-blue-600 transition">{% trans "Home" %}</a></li>
+                <li><a href="{% url 'about-us' %}" class="hover:text-blue-600 transition">{% trans "About Us" %}</a></li>
+                <li><a href="{% url 'privacy-policy' %}" class="hover:text-blue-600 transition">{% trans "Privacy Policy" %}</a></li>
+                <li><a href="{% url 'terms-of-use' %}" class="hover:text-blue-600 transition">{% trans "Terms of Use" %}</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3 class="text-zinc-800 font-semibold mb-3">{% trans "Contact" %}</h3>
+            <ul class="space-y-2">
+                <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-gray-500 text-base">mail</span>
+                    <a href="mailto:contato@sh0rtly.com" class="hover:text-blue-600 transition">
+                        contato@sh0rtly.com
+                    </a>
+                </li>
+                <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-gray-500 text-base">public</span>
+                    <a href="https://sh0rtly.com" target="_blank" class="hover:text-blue-600 transition">
+                        www.sh0rtly.com
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="border-t border-zinc-200 p-4 text-center text-xs text-zinc-500">
+        © {{ now|date:"Y" }} Sh0rtly.com — 
+        {% trans "All rights reserved." %}
+    </div>
+</footer>
