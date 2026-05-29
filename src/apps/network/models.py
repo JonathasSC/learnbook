@@ -66,3 +66,5 @@ class Follow(BaseModelAbstract):
         if self.follower == self.followed:
             raise ValidationError("Um usuário não pode seguir a si mesmo.")
         super().clean()
+
+

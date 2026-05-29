@@ -299,3 +299,5 @@
 [WARNING] 2026-05-28 21:36:04,495 django.security.csrf - Forbidden (Origin checking failed - http://localhost:8082 does not match any trusted origins.): /account/login/
 [WARNING] 2026-05-28 21:36:07,208 django.security.csrf - Forbidden (Origin checking failed - http://localhost:8082 does not match any trusted origins.): /account/login/
 [WARNING] 2026-05-28 21:36:15,432 django.security.csrf - Forbidden (Origin checking failed - http://localhost:8082 does not match any trusted origins.): /account/login/
+[WARNING] 2026-05-29 15:52:07,588 django.security.csrf - Forbidden (CSRF token from POST incorrect.): /account/login/
+[WARNING] 2026-05-29 15:52:10,310 django.security.csrf - Forbidden (CSRF token from POST incorrect.): /account/login/

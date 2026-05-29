@@ -56,7 +56,7 @@ class UserLoginView(View):
 
     def get(self, request):
         if request.user.is_authenticated:
-            return redirect("converter:home")
+            return redirect("network:home")
         return render(request, self.template_name, {"form": self.form_class()})
 
     def post(self, request):
@@ -73,7 +73,7 @@ class UserLoginView(View):
             return render(request, self.template_name, {"form": form}, status=400)
 
         login(request, result.user)
-        return redirect("converter:home")
+        return redirect("network:home")
 
     def _handle_error(self, request, error_code):
         errors = {

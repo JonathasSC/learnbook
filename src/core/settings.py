@@ -123,6 +123,7 @@ INSTALLED_APPS = [
     "apps.common",
     "apps.account",
     "apps.network",
+    "apps.education",
     "apps.institutional",
 ]
 
@@ -188,7 +189,7 @@ ACCOUNT_FORMS = {
 }
 
 LOGIN_URL = "account:login"
-LOGIN_REDIRECT_URL = "converter:home"
+LOGIN_REDIRECT_URL = "network:home"
 LOGOUT_REDIRECT_URL = "account:login"
 
 # ================================================================

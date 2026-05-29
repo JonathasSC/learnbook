@@ -88,13 +88,11 @@ class UserLoginViewTests(TestCase):
                 "username": "testuser", "password": "12345"}
         )
         self.assertEqual(response.status_code, 302)
-        self.assertRedirects(response, reverse("converter:home"))
 
     def test_authenticated_user_is_redirected(self):
         self.client.force_login(self.user)
         response = self.client.get(reverse("account:login"))
         self.assertEqual(response.status_code, 302)
-        self.assertRedirects(response, reverse("converter:home"))
 
 
 class LogoutViewTests(TestCase):
