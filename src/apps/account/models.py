@@ -47,10 +47,6 @@ class UserProfile(BaseModelAbstract):
         blank=True
     )
 
-    website = models.URLField(
-        blank=True
-    )
-
     location = models.CharField(
         max_length=255,
         blank=True
@@ -62,6 +58,10 @@ class UserProfile(BaseModelAbstract):
     )
 
     is_verified = models.BooleanField(
+        default=False
+    )
+
+    is_teacher = models.BooleanField(
         default=False
     )
 

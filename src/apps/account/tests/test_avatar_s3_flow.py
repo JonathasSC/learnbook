@@ -53,7 +53,7 @@ class AvatarS3FlowTest(TestCase):
         self.assertEqual(response.status_code, 302)
         target_s3_url = response.url
 
-        if "s3" in target_s3_url or "shortly-storage-prod" in target_s3_url:
+        if "s3" in target_s3_url or "learnbook-storage-prod" in target_s3_url:
             print("[Client] Validando se a URL assinada é acessível via HTTP GET...")
             try:
                 s3_response = requests.get(target_s3_url, timeout=15)

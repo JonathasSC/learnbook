@@ -2,7 +2,6 @@ import os
 import sys
 from pathlib import Path
 
-from celery.schedules import crontab
 from dotenv import load_dotenv as loadenv
 
 # ================================================================
@@ -123,6 +122,8 @@ INSTALLED_APPS = [
     # Local apps
     "apps.common",
     "apps.account",
+    "apps.network",
+    "apps.institutional",
 ]
 
 # ================================================================
@@ -131,7 +132,6 @@ INSTALLED_APPS = [
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
-    "apps.security.middleware.ExponentialBanMiddleware",
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
@@ -160,7 +160,6 @@ TEMPLATES = [
                 "django.template.context_processors.request",
                 "django.contrib.auth.context_processors.auth",
                 "django.contrib.messages.context_processors.messages",
-                "apps.billing.context_processors.user_balance",
             ],
         },
     },
@@ -231,11 +230,12 @@ STORAGES = {
 if os.getenv("USE_S3") == "TRUE":
     AWS_ACCESS_KEY_ID = os.environ.get("AWS_ACCESS_KEY_ID")
     AWS_SECRET_ACCESS_KEY = os.environ.get("AWS_SECRET_ACCESS_KEY")
-    AWS_SESSION_TOKEN = os.environ.get("AWS_SESSION_TOKEN") # Adicionado para credenciais temporárias
+    # Adicionado para credenciais temporárias
+    AWS_SESSION_TOKEN = os.environ.get("AWS_SESSION_TOKEN")
     AWS_STORAGE_BUCKET_NAME = os.environ.get("AWS_STORAGE_BUCKET_NAME")
     AWS_S3_REGION_NAME = os.environ.get("AWS_S3_REGION_NAME")
     AWS_S3_CUSTOM_DOMAIN = os.environ.get("AWS_S3_CUSTOM_DOMAIN")
-    
+
     AWS_S3_VERIFY = True
     AWS_S3_USE_SSL = True
     AWS_S3_SIGNATURE_VERSION = "s3v4"
@@ -244,7 +244,7 @@ if os.getenv("USE_S3") == "TRUE":
     AWS_QUERYSTRING_EXPIRE = 3600
     AWS_S3_FILE_OVERWRITE = False
     AWS_DEFAULT_ACL = None
-    
+
     AWS_S3_OBJECT_PARAMETERS = {
         "CacheControl": "max-age=86400",
     }
@@ -253,7 +253,7 @@ if os.getenv("USE_S3") == "TRUE":
         "BACKEND": "apps.common.storage_backends.PrivateS3Storage",
         "OPTIONS": {
             "bucket_name": AWS_STORAGE_BUCKET_NAME,
-            "region_name": "sa-east-1", # Forçado explicitamente
+            "region_name": "sa-east-1",  # Forçado explicitamente
             "querystring_auth": True,
             "querystring_expire": 3600,
             "signature_version": "s3v4",

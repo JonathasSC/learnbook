@@ -1,0 +1,301 @@
+[INFO] 2026-05-28 19:53:13,518 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 19:53:34,250 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/core/settings.py changed, reloading.
+[INFO] 2026-05-28 19:53:39,263 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 19:56:42,389 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 19:57:31,686 django.server - "GET / HTTP/1.1" 500 145
+[ERROR] 2026-05-28 19:57:31,767 django.server - "GET /favicon.ico HTTP/1.1" 500 145
+[ERROR] 2026-05-28 19:57:36,657 django.server - "GET /admin HTTP/1.1" 500 145
+[ERROR] 2026-05-28 19:57:36,694 django.server - "GET /favicon.ico HTTP/1.1" 500 145
+[INFO] 2026-05-28 19:57:49,590 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/core/settings.py changed, reloading.
+[INFO] 2026-05-28 19:57:55,336 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 19:57:58,023 django.server - "GET /admin HTTP/1.1" 301 0
+[INFO] 2026-05-28 19:57:58,223 django.server - "GET /admin/ HTTP/1.1" 302 0
+[ERROR] 2026-05-28 19:57:58,487 django.server - "GET /admin/login/?next=/admin/ HTTP/1.1" 500 145
+[WARNING] 2026-05-28 19:57:58,575 django.server - "GET /favicon.ico HTTP/1.1" 404 179
+[INFO] 2026-05-28 19:58:11,189 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/core/settings.py changed, reloading.
+[INFO] 2026-05-28 19:58:16,581 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 19:59:20,078 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:00:13,101 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 20:00:19,985 django.server - "GET /admin/login/?next=/admin/ HTTP/1.1" 500 138140
+[INFO] 2026-05-28 20:01:08,218 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/core/settings.py changed, reloading.
+[INFO] 2026-05-28 20:01:14,174 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:01:17,646 django.server - "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4209
+[INFO] 2026-05-28 20:01:17,696 django.server - "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+[INFO] 2026-05-28 20:01:17,697 django.server - "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+[INFO] 2026-05-28 20:01:17,716 django.server - "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+[INFO] 2026-05-28 20:01:17,774 django.server - "GET /static/admin/css/login.css HTTP/1.1" 200 951
+[INFO] 2026-05-28 20:01:17,777 django.server - "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+[INFO] 2026-05-28 20:01:17,848 django.server - "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+[INFO] 2026-05-28 20:01:17,848 django.server - "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+[INFO] 2026-05-28 20:03:13,110 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:03:16,443 django.server - "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+[INFO] 2026-05-28 20:03:16,603 django.server - "GET /admin/ HTTP/1.1" 200 15076
+[INFO] 2026-05-28 20:03:16,695 django.server - "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+[INFO] 2026-05-28 20:03:16,695 django.server - "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+[INFO] 2026-05-28 20:03:16,718 django.server - "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+[INFO] 2026-05-28 20:03:20,904 django.server - "GET /admin/network/post/ HTTP/1.1" 200 14416
+[INFO] 2026-05-28 20:03:20,941 django.server - "GET /static/admin/css/changelists.css HTTP/1.1" 200 6878
+[INFO] 2026-05-28 20:03:20,992 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:03:21,000 django.server - "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+[INFO] 2026-05-28 20:03:21,018 django.server - "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+[INFO] 2026-05-28 20:03:21,021 django.server - "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+[INFO] 2026-05-28 20:03:21,062 django.server - "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+[INFO] 2026-05-28 20:03:21,078 django.server - "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+[INFO] 2026-05-28 20:03:21,084 django.server - "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+[INFO] 2026-05-28 20:03:21,132 django.server - "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+[INFO] 2026-05-28 20:03:21,203 django.server - "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+[INFO] 2026-05-28 20:03:21,244 django.server - "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+[INFO] 2026-05-28 20:03:21,281 django.server - "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+[INFO] 2026-05-28 20:03:22,680 django.server - "GET / HTTP/1.1" 200 12099
+[INFO] 2026-05-28 20:03:53,569 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/core/urls.py changed, reloading.
+[INFO] 2026-05-28 20:03:58,646 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:04:14,979 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/core/urls.py changed, reloading.
+[INFO] 2026-05-28 20:04:20,081 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:12:09,551 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 20:12:14,670 django.server - "GET / HTTP/1.1" 500 276724
+[INFO] 2026-05-28 20:13:30,733 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 20:14:07,193 django.server - "GET / HTTP/1.1" 500 299095
+[INFO] 2026-05-28 20:14:47,464 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 20:14:54,887 django.server - "GET / HTTP/1.1" 500 236991
+[ERROR] 2026-05-28 20:15:18,099 django.server - "GET / HTTP/1.1" 500 201274
+[ERROR] 2026-05-28 20:15:19,390 django.server - "GET / HTTP/1.1" 500 201274
+[INFO] 2026-05-28 20:16:04,376 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/apps/network/urls.py changed, reloading.
+[INFO] 2026-05-28 20:16:09,921 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 20:16:23,878 django.server - "GET / HTTP/1.1" 500 201039
+[INFO] 2026-05-28 20:21:05,429 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/core/urls.py changed, reloading.
+[INFO] 2026-05-28 20:21:11,214 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 20:21:41,585 django.server - "GET / HTTP/1.1" 500 221190
+[ERROR] 2026-05-28 20:21:56,374 django.server - "GET / HTTP/1.1" 500 220316
+[ERROR] 2026-05-28 20:21:57,445 django.server - "GET / HTTP/1.1" 500 220316
+[ERROR] 2026-05-28 20:22:08,339 django.server - "GET / HTTP/1.1" 500 222017
+[ERROR] 2026-05-28 20:22:15,575 django.server - "GET / HTTP/1.1" 500 221969
+[ERROR] 2026-05-28 20:22:16,385 django.server - "GET / HTTP/1.1" 500 221969
+[INFO] 2026-05-28 20:23:03,262 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 20:23:38,077 django.server - "GET / HTTP/1.1" 500 221969
+[INFO] 2026-05-28 20:24:12,798 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/core/urls.py changed, reloading.
+[INFO] 2026-05-28 20:24:18,249 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 20:24:31,210 django.server - "GET / HTTP/1.1" 500 221969
+[INFO] 2026-05-28 20:24:45,064 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 20:24:53,956 django.server - "GET / HTTP/1.1" 500 221969
+[ERROR] 2026-05-28 20:24:57,273 django.server - "GET / HTTP/1.1" 500 221969
+[INFO] 2026-05-28 20:25:01,193 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/core/urls.py changed, reloading.
+[INFO] 2026-05-28 20:25:14,299 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:25:36,166 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/apps/account/views/auth.py changed, reloading.
+[INFO] 2026-05-28 20:25:41,519 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:26:31,556 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:29:06,080 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 20:29:12,889 django.server - "GET / HTTP/1.1" 500 200703
+[INFO] 2026-05-28 20:30:09,924 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/core/settings.py changed, reloading.
+[INFO] 2026-05-28 20:30:14,159 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:30:23,316 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/core/settings.py changed, reloading.
+[INFO] 2026-05-28 20:30:28,757 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 20:30:32,246 django.server - "GET / HTTP/1.1" 500 200769
+[ERROR] 2026-05-28 20:30:36,599 django.server - "GET / HTTP/1.1" 500 200769
+[INFO] 2026-05-28 20:30:46,337 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/core/urls.py changed, reloading.
+[INFO] 2026-05-28 20:30:51,895 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 20:30:55,715 django.server - "GET / HTTP/1.1" 500 200769
+[INFO] 2026-05-28 20:31:16,853 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:32:02,382 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/apps/institutional/views.py changed, reloading.
+[INFO] 2026-05-28 20:32:07,770 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:32:30,888 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 20:32:48,152 django.server - "GET / HTTP/1.1" 500 201009
+[INFO] 2026-05-28 20:33:09,922 django.server - "GET / HTTP/1.1" 200 9757
+[INFO] 2026-05-28 20:33:09,959 django.server - "GET /static/common/css/default.css HTTP/1.1" 200 76
+[WARNING] 2026-05-28 20:33:09,970 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[INFO] 2026-05-28 20:33:09,977 django.server - "GET /static/common/svg/logo/without_bg_with_text_blue.svg HTTP/1.1" 200 5514
+[INFO] 2026-05-28 20:33:10,045 django.server - "GET /static/common/js/utilities.js HTTP/1.1" 200 1134
+[INFO] 2026-05-28 20:33:10,105 django.server - "GET /static/common/js/gradient-header.js HTTP/1.1" 200 451
+[WARNING] 2026-05-28 20:33:10,161 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 20:33:10,803 django.server - "GET /static/common/favicon.ico HTTP/1.1" 200 4286
+[INFO] 2026-05-28 20:36:48,135 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:37:01,506 django.server - "GET /admin/ HTTP/1.1" 200 15076
+[INFO] 2026-05-28 20:37:03,995 django.server - "GET /admin/network/post/ HTTP/1.1" 200 36604
+[INFO] 2026-05-28 20:37:04,063 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:37:05,961 django.server - "GET /admin/network/post/d8727b30-0f45-4546-8a3c-4856c32740d8/change/ HTTP/1.1" 200 18386
+[INFO] 2026-05-28 20:37:06,007 django.server - "GET /static/admin/css/forms.css HTTP/1.1" 200 8525
+[INFO] 2026-05-28 20:37:06,013 django.server - "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+[INFO] 2026-05-28 20:37:06,048 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:37:06,081 django.server - "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+[INFO] 2026-05-28 20:37:06,132 django.server - "GET /static/admin/css/widgets.css HTTP/1.1" 200 11973
+[INFO] 2026-05-28 20:37:06,166 django.server - "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+[INFO] 2026-05-28 20:37:09,672 django.server - "GET / HTTP/1.1" 200 9757
+[WARNING] 2026-05-28 20:37:09,699 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 20:37:09,700 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 20:37:13,910 django.server - "GET /admin/user_account/user/ HTTP/1.1" 200 21675
+[INFO] 2026-05-28 20:37:13,944 django.server - "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+[INFO] 2026-05-28 20:37:13,951 django.server - "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+[INFO] 2026-05-28 20:37:13,988 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:37:14,010 django.server - "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 560
+[INFO] 2026-05-28 20:37:14,071 django.server - "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+[INFO] 2026-05-28 20:37:35,654 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/core/settings.py changed, reloading.
+[INFO] 2026-05-28 20:37:40,995 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:39:05,222 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/apps/network/admin.py changed, reloading.
+[INFO] 2026-05-28 20:39:10,733 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:39:59,112 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:40:06,647 django.server - "GET /admin/user_account/user/ HTTP/1.1" 200 22963
+[INFO] 2026-05-28 20:40:06,703 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:40:09,460 django.server - "GET /admin/network/comment/ HTTP/1.1" 200 15745
+[INFO] 2026-05-28 20:40:09,509 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:40:12,351 django.server - "GET /admin/network/post/ HTTP/1.1" 200 37892
+[INFO] 2026-05-28 20:40:12,404 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:40:13,627 django.server - "GET /admin/network/post/d8727b30-0f45-4546-8a3c-4856c32740d8/change/ HTTP/1.1" 200 19674
+[INFO] 2026-05-28 20:40:13,682 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:40:15,840 django.server - "GET /admin/network/follow/ HTTP/1.1" 200 21496
+[INFO] 2026-05-28 20:40:15,896 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:40:18,064 django.server - "GET /admin/network/follow/ HTTP/1.1" 200 21496
+[INFO] 2026-05-28 20:40:18,110 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:40:20,034 django.server - "GET / HTTP/1.1" 200 9757
+[WARNING] 2026-05-28 20:40:20,061 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 20:40:20,061 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 20:40:24,115 django.server - "GET /admin/network/follow/f4d2d100-88ce-4baf-90fa-0965b52d90cb/change/ HTTP/1.1" 200 20566
+[INFO] 2026-05-28 20:40:24,169 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:40:29,540 django.server - "GET /admin/network/follow/ HTTP/1.1" 200 21496
+[INFO] 2026-05-28 20:40:29,589 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:40:31,692 django.server - "GET /admin/network/follow/add/ HTTP/1.1" 200 20161
+[INFO] 2026-05-28 20:40:31,741 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:40:35,225 django.server - "POST /admin/network/follow/add/ HTTP/1.1" 302 0
+[INFO] 2026-05-28 20:40:35,255 django.server - "GET /admin/network/follow/ HTTP/1.1" 200 22209
+[INFO] 2026-05-28 20:40:35,350 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:40:36,381 django.server - "GET /admin/network/follow/add/ HTTP/1.1" 200 20161
+[INFO] 2026-05-28 20:40:36,438 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:40:39,347 django.server - "POST /admin/network/follow/add/ HTTP/1.1" 302 0
+[INFO] 2026-05-28 20:40:39,373 django.server - "GET /admin/network/follow/ HTTP/1.1" 200 22638
+[INFO] 2026-05-28 20:40:39,472 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:40:40,377 django.server - "GET /admin/network/follow/add/ HTTP/1.1" 200 20161
+[INFO] 2026-05-28 20:40:40,426 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[ERROR] 2026-05-28 20:40:47,235 django.server - "POST /admin/network/follow/add/ HTTP/1.1" 500 157276
+[INFO] 2026-05-28 20:40:53,249 django.server - "GET /admin/network/follow/add/ HTTP/1.1" 200 20161
+[INFO] 2026-05-28 20:40:55,214 django.server - "POST /admin/network/follow/add/ HTTP/1.1" 302 0
+[INFO] 2026-05-28 20:40:55,240 django.server - "GET /admin/network/follow/ HTTP/1.1" 200 23067
+[INFO] 2026-05-28 20:40:55,333 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:40:56,442 django.server - "GET /admin/network/follow/add/ HTTP/1.1" 200 20161
+[INFO] 2026-05-28 20:40:56,490 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:41:01,835 django.server - "POST /admin/network/follow/add/ HTTP/1.1" 302 0
+[INFO] 2026-05-28 20:41:01,863 django.server - "GET /admin/network/follow/ HTTP/1.1" 200 23496
+[INFO] 2026-05-28 20:41:01,956 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:41:03,556 django.server - "GET / HTTP/1.1" 200 9757
+[WARNING] 2026-05-28 20:41:03,581 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 20:41:03,880 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 20:41:05,062 django.server - "GET / HTTP/1.1" 200 9757
+[WARNING] 2026-05-28 20:41:05,088 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 20:41:05,311 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 20:43:13,911 django.server - "GET / HTTP/1.1" 200 10899
+[WARNING] 2026-05-28 20:43:13,933 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[INFO] 2026-05-28 20:43:14,106 django.server - "GET /static/common/css/default.css HTTP/1.1" 304 0
+[INFO] 2026-05-28 20:43:14,121 django.server - "GET /static/common/svg/logo/without_bg_with_text_blue.svg HTTP/1.1" 304 0
+[INFO] 2026-05-28 20:43:14,183 django.server - "GET /static/common/js/utilities.js HTTP/1.1" 304 0
+[WARNING] 2026-05-28 20:43:14,217 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 20:43:14,220 django.server - "GET /static/common/js/gradient-header.js HTTP/1.1" 304 0
+[INFO] 2026-05-28 20:43:56,150 django.server - "GET / HTTP/1.1" 200 11903
+[WARNING] 2026-05-28 20:43:56,177 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 20:43:56,177 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 20:44:16,870 django.server - "GET /admin/network/follow/0b568ab1-1f42-4a17-b2df-ac95e5f45b9c/change/ HTTP/1.1" 200 20566
+[INFO] 2026-05-28 20:44:16,924 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:44:19,001 django.server - "GET /admin/network/follow/add/ HTTP/1.1" 200 20161
+[INFO] 2026-05-28 20:44:21,750 django.server - "GET /admin/network/follow/add/ HTTP/1.1" 200 20161
+[INFO] 2026-05-28 20:44:22,288 django.server - "GET /admin/network/follow/ HTTP/1.1" 200 23212
+[INFO] 2026-05-28 20:44:23,108 django.server - "GET /admin/network/follow/ddfb23e7-89a0-4d85-84c9-9fc334eb7593/change/ HTTP/1.1" 200 20566
+[INFO] 2026-05-28 20:44:23,157 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:44:24,878 django.server - "GET /admin/network/follow/ HTTP/1.1" 200 23212
+[INFO] 2026-05-28 20:44:26,095 django.server - "GET /admin/network/follow/ HTTP/1.1" 200 23212
+[INFO] 2026-05-28 20:44:26,142 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:44:27,074 django.server - "GET /admin/network/follow/9dfe50f7-8ca5-4414-94e1-9e282214506a/change/ HTTP/1.1" 200 20566
+[INFO] 2026-05-28 20:44:27,125 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:44:28,497 django.server - "GET /admin/network/follow/ HTTP/1.1" 200 23212
+[INFO] 2026-05-28 20:46:15,432 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/apps/network/admin.py changed, reloading.
+[INFO] 2026-05-28 20:46:23,026 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:46:27,053 django.server - "GET /admin/network/follow/ HTTP/1.1" 200 26115
+[INFO] 2026-05-28 20:46:27,119 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:46:31,619 django.server - "GET /admin/network/follow/4f1cead0-e14c-4f16-a9ce-2065f606742d/change/ HTTP/1.1" 200 20373
+[INFO] 2026-05-28 20:46:31,670 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:46:33,322 django.server - "GET /admin/network/follow/4f1cead0-e14c-4f16-a9ce-2065f606742d/delete/ HTTP/1.1" 200 15862
+[INFO] 2026-05-28 20:46:33,397 django.server - "GET /static/admin/js/cancel.js HTTP/1.1" 200 884
+[INFO] 2026-05-28 20:46:33,981 django.server - "POST /admin/network/follow/4f1cead0-e14c-4f16-a9ce-2065f606742d/delete/ HTTP/1.1" 302 0
+[INFO] 2026-05-28 20:46:34,015 django.server - "GET /admin/network/follow/ HTTP/1.1" 200 25802
+[INFO] 2026-05-28 20:46:34,112 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:46:36,396 django.server - "GET / HTTP/1.1" 200 10842
+[WARNING] 2026-05-28 20:46:36,426 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 20:46:36,426 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 20:47:42,663 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/apps/account/admin.py changed, reloading.
+[INFO] 2026-05-28 20:47:48,567 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:49:58,233 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:50:35,752 django.utils.autoreload - /mnt/c/Users/Jonathas/Documents/04-projetos/desenvolvimento/repositorios/ativos/learnbook/src/apps/account/admin.py changed, reloading.
+[INFO] 2026-05-28 20:50:41,235 django.utils.autoreload - Watching for file changes with StatReloader
+[INFO] 2026-05-28 20:51:14,233 django.server - "GET / HTTP/1.1" 200 12822
+[WARNING] 2026-05-28 20:51:14,278 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 20:51:14,318 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[ERROR] 2026-05-28 20:51:43,578 django.server - "GET / HTTP/1.1" 500 236859
+[ERROR] 2026-05-28 20:51:52,559 django.server - "GET / HTTP/1.1" 500 236859
+[ERROR] 2026-05-28 20:51:53,411 django.server - "GET / HTTP/1.1" 500 236913
+[ERROR] 2026-05-28 20:51:54,281 django.server - "GET / HTTP/1.1" 500 236913
+[INFO] 2026-05-28 20:53:40,066 django.server - "GET / HTTP/1.1" 200 12822
+[WARNING] 2026-05-28 20:53:40,098 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 20:53:40,403 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 20:54:34,251 django.server - "GET / HTTP/1.1" 200 37563
+[WARNING] 2026-05-28 20:54:34,282 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[INFO] 2026-05-28 20:54:34,413 django.server - "GET /static/common/css/default.css HTTP/1.1" 304 0
+[INFO] 2026-05-28 20:54:34,429 django.server - "GET /static/common/svg/logo/without_bg_with_text_blue.svg HTTP/1.1" 304 0
+[INFO] 2026-05-28 20:54:34,486 django.server - "GET /static/common/js/utilities.js HTTP/1.1" 304 0
+[INFO] 2026-05-28 20:54:34,555 django.server - "GET /static/common/js/gradient-header.js HTTP/1.1" 304 0
+[WARNING] 2026-05-28 20:54:34,578 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[WARNING] 2026-05-28 20:54:50,868 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 20:54:50,880 django.server - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 3278
+[INFO] 2026-05-28 20:55:14,391 django.server - "GET / HTTP/1.1" 200 37553
+[WARNING] 2026-05-28 20:55:14,419 django.server - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 3278
+[WARNING] 2026-05-28 20:55:14,427 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 20:55:14,427 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 20:56:32,466 django.server - "GET / HTTP/1.1" 200 37553
+[WARNING] 2026-05-28 20:56:32,494 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 20:56:32,659 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 20:56:46,498 django.server - "GET / HTTP/1.1" 200 37563
+[WARNING] 2026-05-28 20:56:46,522 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 20:56:46,820 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 20:57:02,824 django.server - "GET / HTTP/1.1" 200 37393
+[WARNING] 2026-05-28 20:57:02,850 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 20:57:02,964 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 20:59:43,090 django.server - "GET /admin/network/post/ HTTP/1.1" 200 51428
+[INFO] 2026-05-28 20:59:43,146 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:59:47,093 django.server - "GET /admin/network/post/f2c1a3d8-461f-490f-a2a9-7aed4b5fb8e2/change/ HTTP/1.1" 200 30553
+[INFO] 2026-05-28 20:59:47,139 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 20:59:47,169 django.server - "GET /static/admin/js/inlines.js HTTP/1.1" 200 15628
+[INFO] 2026-05-28 20:59:58,787 django.server - "POST /admin/network/post/f2c1a3d8-461f-490f-a2a9-7aed4b5fb8e2/change/ HTTP/1.1" 302 0
+[INFO] 2026-05-28 20:59:58,984 django.server - "GET /admin/network/post/ HTTP/1.1" 200 51702
+[INFO] 2026-05-28 20:59:59,077 django.server - "GET /admin/jsi18n/ HTTP/1.1" 200 8514
+[INFO] 2026-05-28 21:00:02,409 django.server - "GET / HTTP/1.1" 200 37681
+[WARNING] 2026-05-28 21:00:02,433 django.server - "GET /media/post_media/Gemini_Generated_Image_7k44d87k44d87k44.png HTTP/1.1" 404 3314
+[WARNING] 2026-05-28 21:00:02,438 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 21:00:02,444 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 21:00:06,100 django.server - "GET / HTTP/1.1" 200 37681
+[WARNING] 2026-05-28 21:00:06,126 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 21:00:06,420 django.server - "GET /media/post_media/Gemini_Generated_Image_7k44d87k44d87k44.png HTTP/1.1" 404 3314
+[WARNING] 2026-05-28 21:00:06,424 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[WARNING] 2026-05-28 21:00:12,309 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 21:00:12,633 django.server - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 3278
+[INFO] 2026-05-28 21:00:27,641 django.server - "GET / HTTP/1.1" 200 37681
+[WARNING] 2026-05-28 21:00:27,683 django.server - "GET /media/post_media/Gemini_Generated_Image_7k44d87k44d87k44.png HTTP/1.1" 404 3314
+[WARNING] 2026-05-28 21:00:27,688 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 21:00:27,697 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[WARNING] 2026-05-28 21:00:27,983 django.server - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 3278
+[INFO] 2026-05-28 21:00:28,500 django.server - "GET / HTTP/1.1" 200 37681
+[WARNING] 2026-05-28 21:00:28,533 django.server - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 3278
+[WARNING] 2026-05-28 21:00:28,538 django.server - "GET /static/converter/css/form.css HTTP/1.1" 404 1880
+[WARNING] 2026-05-28 21:00:28,587 django.server - "GET /media/post_media/Gemini_Generated_Image_7k44d87k44d87k44.png HTTP/1.1" 404 3314
+[WARNING] 2026-05-28 21:00:28,641 django.server - "GET /static/dashboard/js/url_actions.js HTTP/1.1" 404 1895
+[INFO] 2026-05-28 21:00:50,299 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 21:00:57,839 django.server - "GET / HTTP/1.1" 500 145
+[WARNING] 2026-05-28 21:00:57,960 django.server - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+[ERROR] 2026-05-28 21:00:58,994 django.server - "GET / HTTP/1.1" 500 145
+[WARNING] 2026-05-28 21:00:59,014 django.server - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+[ERROR] 2026-05-28 21:01:44,394 django.server - "GET / HTTP/1.1" 500 145
+[WARNING] 2026-05-28 21:01:44,434 django.server - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+[ERROR] 2026-05-28 21:01:45,151 django.server - "GET / HTTP/1.1" 500 145
+[WARNING] 2026-05-28 21:01:45,169 django.server - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+[ERROR] 2026-05-28 21:01:45,691 django.server - "GET / HTTP/1.1" 500 145
+[WARNING] 2026-05-28 21:01:45,713 django.server - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+[INFO] 2026-05-28 21:02:04,626 django.utils.autoreload - Watching for file changes with StatReloader
+[ERROR] 2026-05-28 21:02:07,474 django.server - "GET / HTTP/1.1" 500 145
+[WARNING] 2026-05-28 21:02:07,512 django.server - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+[INFO] 2026-05-28 21:02:42,211 django.utils.autoreload - Watching for file changes with StatReloader
+[WARNING] 2026-05-28 21:36:04,495 django.security.csrf - Forbidden (Origin checking failed - http://localhost:8082 does not match any trusted origins.): /account/login/
+[WARNING] 2026-05-28 21:36:07,208 django.security.csrf - Forbidden (Origin checking failed - http://localhost:8082 does not match any trusted origins.): /account/login/
+[WARNING] 2026-05-28 21:36:15,432 django.security.csrf - Forbidden (Origin checking failed - http://localhost:8082 does not match any trusted origins.): /account/login/

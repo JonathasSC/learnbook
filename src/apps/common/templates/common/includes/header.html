@@ -1,11 +1,10 @@
-{% load static %}
-{% load i18n %}
-{% load toggler_tags %}
+{% load static i18n %}
+
 
 <header id="main-header" class="fixed w-full z-50 border-zinc-100 bg-transparent transition-all duration-300 ease-in-out">
   <div class="border-box px-4 py-3 flex items-center justify-between">
-    <a href="{% url 'converter:home' %}" class="text-2xl font-bold text-gray-800">
-      <img class='w-36' src="{% static 'common/svg/logo/without_bg_with_text_blue.svg' %}" alt="{% trans 'Shortly logo' %}">
+    <a href="{% url 'network:home' %}" class="text-2xl font-bold text-gray-800">
+      <img class='w-36' src="{% static 'common/svg/logo/without_bg_with_text_blue.svg' %}" alt="{% trans 'learnbook logo' %}">
     </a>
 
     <div class="flex items-center gap-3">
@@ -55,14 +54,6 @@
             <span class="hidden sm:block">{% trans "Create Account" %}</span>
           </a>
         {% else %}
-          <a href="{% url 'wallet_page' %}" 
-            class="bg-blue-100 rounded-full text-blue-500 text-base font-bold flex items-center gap-2 px-3 py-2 shadow-sm">
-            <span class="text-white bg-blue-500 rounded-full w-6 h-6 flex items-center justify-center">
-              C
-            </span>
-            {{ user_balance }}
-          </a>
-
           <div class="relative group">
             <div class="relative inline-flex items-center justify-center">
               <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center 
@@ -102,11 +93,6 @@
 
             <div class="absolute right-0 mt-2 w-48 bg-white shadow-lg border border-zinc-200 rounded-lg 
                         opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-
-              <a href="{% url 'dashboard_home' %}" class="flex items-center gap-2 px-4 py-2 text-sm hover:bg-zinc-100">
-                <span class="material-symbols-outlined text-blue-500">dashboard</span>
-                {% trans "Dashboard" %}
-              </a>
 
               <a href="{% url 'account:profile_edit' %}" class="flex items-center gap-2 px-4 py-2 text-sm hover:bg-zinc-100">
                 <span class="material-symbols-outlined text-blue-500">person</span>
@@ -179,14 +165,6 @@
           <a href="{% url 'account:register' %}" class="block px-4 py-2 text-sm hover:bg-zinc-100">{% trans "Create Account" %}</a>
 
           {% else %}
-
-          <a href="{% url 'dashboard_home' %}" class="block px-4 py-2 text-sm hover:bg-zinc-100">{% trans "Dashboard" %}</a>
-
-          {% if user|feature_enabled:"profile_available" %}
-
-          <a href="{% url 'account:profile_edit' %}" class="block px-4 py-2 text-sm hover:bg-zinc-100">{% trans "My Account" %}</a>
-
-          {% endif %}
           
           <form action="{% url 'account:logout' %}" method="post">
             {% csrf_token %}

@@ -48,7 +48,7 @@ package-dir = { "" = "." }
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["core*", "apps*", "shortly*"]
+include = ["core*", "apps*", "learnbook*"]
 exclude = ["locale*", "templates*", "static*", "logs*"]
 
 [dependency-groups]

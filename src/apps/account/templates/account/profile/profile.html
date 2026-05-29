@@ -117,12 +117,6 @@
         <div class="flex flex-col gap-6 md:col-span-2">
           <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8">
             <div class="flex flex-col gap-1.5">
-              <label class="text-xs font-bold text-zinc-700">{% trans "Website / Link" %}</label>
-              {{ form.website|add_class:"w-full p-2 border text-sm sm:text-md border-zinc-200 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" }}
-              {% if form.website.errors %}<p class="text-[10px] text-rose-500 mt-1">{{ form.website.errors.0 }}</p>{% endif %}
-            </div>
-
-            <div class="flex flex-col gap-1.5">
               <label class="text-xs font-bold text-zinc-700">{% trans "Location" %}</label>
               {{ form.location|add_class:"w-full p-2 border text-sm sm:text-md border-zinc-200 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" }}
               {% if form.location.errors %}<p class="text-[10px] text-rose-500 mt-1">{{ form.location.errors.0 }}</p>{% endif %}
@@ -133,7 +127,7 @@
 
       <!-- Action Buttons -->
       <div class="flex items-center justify-end gap-3 mt-4 border-t border-zinc-100 pt-8">
-        <a href="{% url 'converter:home' %}" class="px-6 py-2.5 text-sm font-semibold text-zinc-500 hover:text-zinc-900 transition-colors">
+        <a href="{% url 'network:home' %}" class="px-6 py-2.5 text-sm font-semibold text-zinc-500 hover:text-zinc-900 transition-colors">
           {% trans "Back" %}
         </a>
         <button type="submit" id="save-profile-btn" class="btn justify-center bg-blue-500 text-white hover:bg-blue-600 transition">

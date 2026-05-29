@@ -17,11 +17,9 @@ from django.utils import timezone
 from django.utils.translation import gettext_lazy as translate
 from django.views import View
 
-from apps.account.dtos.create_user_dto import CreateUserDTO
 from apps.account.dtos.login_user_dto import LoginUserDTO
 from apps.account.forms.auth import CustomLoginForm, CustomRegisterForm
 from apps.account.models import UserDeletionSchedule
-from apps.account.services.create_user_service import CreateUserService
 from apps.account.services.login_user_service import LoginUserService
 
 User = get_user_model()
@@ -44,9 +42,8 @@ class UserRegisterView(View):
             return render(request, self.template_name, {'form': form})
 
         try:
-            dto = CreateUserDTO(**form.cleaned_data)
-            CreateUserService.execute(dto)
-            print("REGISTER POST HIT:", datetime.now(), request.META.get("REMOTE_ADDR"))
+            print("REGISTER POST HIT:", datetime.now(),
+                  request.META.get("REMOTE_ADDR"))
             return redirect("account:login")
 
         except Exception as error:

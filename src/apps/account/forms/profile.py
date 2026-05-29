@@ -7,22 +7,21 @@ from apps.account.services.image_validator_service import ImageValidator
 
 class ProfileForm(forms.ModelForm):
     first_name = forms.CharField(
-        max_length=150, 
+        max_length=150,
         required=False,
         widget=forms.TextInput(attrs={"class": "form-control"})
     )
     last_name = forms.CharField(
-        max_length=150, 
+        max_length=150,
         required=False,
         widget=forms.TextInput(attrs={"class": "form-control"})
     )
 
     class Meta:
         model = UserProfile
-        fields = ["bio", "website", "location", "birth_date", "avatar"]
+        fields = ["bio", "location", "birth_date", "avatar"]
         widgets = {
             "bio": forms.Textarea(attrs={"class": "form-control", "rows": 3}),
-            "website": forms.URLInput(attrs={"class": "form-control"}),
             "location": forms.TextInput(attrs={"class": "form-control"}),
             "birth_date": forms.DateInput(
                 format="%Y-%m-%d",
@@ -54,18 +53,18 @@ class ProfileForm(forms.ModelForm):
 
     def save(self, commit=True):
         profile = super().save(commit=False)
-        
+
         if not hasattr(profile, 'user') or not profile.user:
             profile.user = self.user
-            
+
         user = profile.user
         if 'first_name' in self.cleaned_data:
             user.first_name = self.cleaned_data['first_name']
         if 'last_name' in self.cleaned_data:
             user.last_name = self.cleaned_data['last_name']
-        
+
         if commit:
             user.save()
             profile.save()
-            
+
         return profile
